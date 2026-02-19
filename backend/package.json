@@ -1,0 +1,12 @@
+{
+  "name": "digital-book-backend",
+  "version": "1.0.0",
+  "description": "Digital Records Backend - PHP API",
+  "scripts": {
+    "start": "C:\\php\\php.exe -S 127.0.0.1:8000 -t src/public src/public/index.php",
+    "dev": "C:\\php\\php.exe -S 127.0.0.1:8000 -t src/public src/public/index.php"
+  },
+  "keywords": ["backend", "api", "php"],
+  "author": "",
+  "license": "MIT"
+}
